@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X, Download, FileText, Briefcase, Sparkles } from "lucide-react";
-import { isCorporateSite } from "../siteMode";
+import { isCorporateSite, isPartnerSite } from "../siteMode";
 
 interface NavbarProps {
   activePage: "career" | "consulting";
@@ -54,7 +54,13 @@ export default function Navbar({ activePage, setActivePage, onScrollToSection }:
         {/* Logo */}
         <button
           id="nav-logo"
-          onClick={() => handlePageSwitch("career")}
+          onClick={() => {
+            if (isPartnerSite) {
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            } else {
+              handlePageSwitch("career");
+            }
+          }}
           className="flex items-center space-x-2.5 text-left group"
         >
           <div className="w-9 h-9 rounded-lg bg-accent-orange flex items-center justify-center text-white font-bold text-lg shadow-sm group-hover:scale-105 transition-transform">
@@ -115,7 +121,7 @@ export default function Navbar({ activePage, setActivePage, onScrollToSection }:
                 Experience
               </button>
             </>
-          ) : (
+          ) : !isPartnerSite ? (
             <button
               id="nav-portfolio-link"
               onClick={() => handlePageSwitch("career")}
@@ -126,10 +132,10 @@ export default function Navbar({ activePage, setActivePage, onScrollToSection }:
               <FileText className="w-4 h-4 text-accent-blue" />
               Career Portfolio
             </button>
-          )}
+          ) : null}
 
           {/* Toggle Button for Consulting */}
-          {!isCorporateSite && (
+          {!isCorporateSite && !isPartnerSite && (
             <button
               id="nav-consulting-toggle"
               onClick={() => handlePageSwitch(activePage === "career" ? "consulting" : "career")}
@@ -243,7 +249,7 @@ export default function Navbar({ activePage, setActivePage, onScrollToSection }:
                 Experience Timeline
               </button>
             </>
-          ) : (
+          ) : !isPartnerSite ? (
             <button
               id="mobile-nav-portfolio"
               onClick={() => handlePageSwitch("career")}
@@ -252,10 +258,10 @@ export default function Navbar({ activePage, setActivePage, onScrollToSection }:
               <FileText className="w-5 h-5 text-accent-blue" />
               Career Portfolio
             </button>
-          )}
+          ) : null}
 
           {/* Toggle between views in mobile */}
-          {!isCorporateSite && (
+          {!isCorporateSite && !isPartnerSite && (
             <button
               id="mobile-nav-toggle"
               onClick={() => handlePageSwitch(activePage === "career" ? "consulting" : "career")}

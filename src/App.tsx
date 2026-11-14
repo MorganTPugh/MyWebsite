@@ -3,13 +3,15 @@ import { motion, AnimatePresence } from "motion/react";
 import Navbar from "./components/Navbar";
 import CareerPage from "./components/CareerPage";
 import Footer from "./components/Footer";
-import { isCorporateSite } from "./siteMode";
+import { isCorporateSite, isPartnerSite } from "./siteMode";
 
 // Lazy-loaded so the corporate build's bundle never pulls in the consulting page.
 const ConsultingPage = lazy(() => import("./components/ConsultingPage"));
 
 export default function App() {
-  const [activePage, setActivePage] = useState<"career" | "consulting">("career");
+  const [activePage, setActivePage] = useState<"career" | "consulting">(
+    isPartnerSite ? "consulting" : "career"
+  );
 
   // Keep page title in sync with active page
   useEffect(() => {
@@ -70,7 +72,11 @@ export default function App() {
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.35, ease: "easeInOut" }}
           >
-            {activePage === "career" || isCorporateSite ? (
+            {isPartnerSite ? (
+              <Suspense fallback={null}>
+                <ConsultingPage />
+              </Suspense>
+            ) : activePage === "career" || isCorporateSite ? (
               <CareerPage
                 onScrollToSection={handleScrollToSection}
                 onNavigateToConsulting={() => {

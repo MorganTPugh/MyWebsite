@@ -8,9 +8,8 @@ import {
   Mail, 
   Linkedin, 
   MapPin, 
-  CheckCircle2, 
-  Sparkles,
-  ArrowUpRight
+  CheckCircle2,
+  Sparkles
 } from "lucide-react";
 import { SERVICES } from "../data";
 import { submitToFormspree } from "../formspree";
@@ -32,21 +31,12 @@ function ServiceIcon({ name, className }: { name: string; className: string }) {
 }
 
 export default function ConsultingPage() {
-  const [selectedService, setSelectedService] = useState<string | null>(null);
   const [formName, setFormName] = useState("");
   const [formEmail, setFormEmail] = useState("");
   const [formMessage, setFormMessage] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [formError, setFormError] = useState(false);
-
-  const handleInquireClick = (serviceTitle: string) => {
-    setSelectedService(serviceTitle);
-    const element = document.getElementById("consulting-contact");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
 
   return (
     <div className="pt-20">
@@ -61,7 +51,7 @@ export default function ConsultingPage() {
           <div className="inline-flex items-center space-x-2 bg-accent-orange/10 border border-accent-orange/20 px-4 py-1.5 rounded-full">
             <span className="w-1.5 h-1.5 rounded-full bg-accent-orange animate-pulse" />
             <span className="font-sans text-[10px] md:text-xs font-bold text-accent-orange tracking-widest uppercase">
-              Freelance Consulting & Coaching
+              Freelance Execution Partner
             </span>
           </div>
 
@@ -121,6 +111,15 @@ export default function ConsultingPage() {
             </div>
           </div>
 
+          <div className="max-w-3xl mx-auto mb-10 text-center space-y-2">
+            <span className="font-mono text-[11px] font-bold text-accent-blue tracking-widest uppercase">
+              A Few Examples — Not The Full List
+            </span>
+            <p className="font-sans text-text-secondary text-sm md:text-base leading-relaxed">
+              These are the projects I get asked about most, but they&apos;re a sample, not a menu. If what you need doesn&apos;t fit neatly into one of these, reach out anyway — I&apos;m open to almost anything.
+            </p>
+          </div>
+
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {SERVICES.map((service, index) => {
               const organicClass = index % 3 === 0 
@@ -134,13 +133,8 @@ export default function ConsultingPage() {
                   className={`bg-white p-8 md:p-10 ${organicClass} border border-gray-100/85 shadow-md hover:shadow-xl hover:shadow-accent-orange/[0.02] transition-all duration-500 flex flex-col justify-between`}
                 >
                   <div className="space-y-6">
-                    <div className="flex items-center justify-between">
-                      <div className="w-12 h-12 rounded-organic-1 bg-accent-blue/10 flex items-center justify-center text-accent-blue">
-                        <ServiceIcon name={service.iconName} className="w-6 h-6" />
-                      </div>
-                      <span className="font-sans text-[11px] font-bold text-accent-orange uppercase bg-accent-orange/5 px-3 py-1 rounded-full">
-                        Custom Scoped
-                      </span>
+                    <div className="w-12 h-12 rounded-organic-1 bg-accent-blue/10 flex items-center justify-center text-accent-blue">
+                      <ServiceIcon name={service.iconName} className="w-6 h-6" />
                     </div>
 
                     <div className="space-y-2">
@@ -169,17 +163,6 @@ export default function ConsultingPage() {
                         ))}
                       </ul>
                     </div>
-                  </div>
-
-                  <div className="pt-8">
-                    <button
-                      id={`inquire-${service.id}`}
-                      onClick={() => handleInquireClick(service.title)}
-                      className="w-full bg-primary hover:bg-primary/95 text-white font-bold py-3 rounded-xl text-sm transition-all flex items-center justify-center gap-2 group cursor-pointer shadow-sm"
-                    >
-                      <span>Inquire About {service.title}</span>
-                      <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                    </button>
                   </div>
                 </div>
               );
@@ -264,17 +247,8 @@ export default function ConsultingPage() {
           </div>
 
           <p className="font-sans text-white/70 text-base md:text-lg max-w-2xl mx-auto text-center leading-relaxed">
-            {selectedService ? (
-              <span>
-                You are inquiring about my <strong className="text-accent-orange">{selectedService}</strong> service. 
-                Let&apos;s build a custom plan that fits your exact timelines.
-              </span>
-            ) : (
-              <span>
-                Whether you have an international trip, personal finances to untangle, a project to get over the finish line, 
-                or creative goals you want to realize — let&apos;s talk.
-              </span>
-            )}
+            Whether it&apos;s one of the examples above or something else entirely — a project to get over the finish line,
+            finances to untangle, a trip to plan, or anything else that needs a capable hand — let&apos;s talk.
           </p>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-6 text-left items-start">
@@ -316,17 +290,6 @@ export default function ConsultingPage() {
                 </div>
               </div>
 
-              {selectedService && (
-                <div className="pt-2 text-center lg:text-left">
-                  <button
-                    id="clear-inquiry-selection"
-                    onClick={() => setSelectedService(null)}
-                    className="font-mono text-xs text-white/70 hover:text-white/90 underline cursor-pointer"
-                  >
-                    Reset custom inquiry selection
-                  </button>
-                </div>
-              )}
             </div>
 
             {/* Right side: Email Form (7 cols) */}
@@ -341,7 +304,7 @@ export default function ConsultingPage() {
                     const ok = await submitToFormspree({
                       name: formName,
                       email: formEmail,
-                      subject: selectedService ? `Consulting: ${selectedService}` : "General Consulting Inquiry",
+                      subject: "General Consulting Inquiry",
                       message: formMessage,
                     });
                     setIsSubmitting(false);
@@ -353,21 +316,6 @@ export default function ConsultingPage() {
                   }}
                   className="space-y-4"
                 >
-                  {selectedService && (
-                    <div className="bg-accent-orange/15 border border-accent-orange/30 p-3 rounded-xl flex items-center justify-between">
-                      <span className="font-sans text-xs text-white">
-                        Inquiry For: <strong className="text-accent-orange font-semibold">{selectedService}</strong>
-                      </span>
-                      <button 
-                        type="button"
-                        onClick={() => setSelectedService(null)}
-                        className="text-[10px] font-mono text-white/70 hover:text-white"
-                      >
-                        [clear]
-                      </button>
-                    </div>
-                  )}
-
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block font-mono text-[10px] uppercase font-bold text-white/60 mb-1.5">
@@ -404,7 +352,7 @@ export default function ConsultingPage() {
                     <input 
                       type="text"
                       required
-                      value={selectedService ? `Consulting: ${selectedService}` : "General Consulting Inquiry"}
+                      value="General Consulting Inquiry"
                       disabled
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white/60 focus:outline-none"
                     />
@@ -417,7 +365,7 @@ export default function ConsultingPage() {
                     <textarea 
                       required
                       rows={4}
-                      placeholder={selectedService ? `What are your main goals with ${selectedService}?` : "Tell me a little about where you are stuck or what you need help with..."}
+                      placeholder="Tell me a little about where you are stuck or what you need help with..."
                       value={formMessage}
                       onChange={(e) => setFormMessage(e.target.value)}
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-accent-orange/50 transition-colors placeholder:text-white/50 resize-none"

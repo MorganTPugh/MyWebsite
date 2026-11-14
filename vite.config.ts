@@ -17,6 +17,7 @@ export default defineConfig(() => {
           main: path.resolve(__dirname, 'index.html'),
           hire: path.resolve(__dirname, 'hire/index.html'),
           all: path.resolve(__dirname, 'all/index.html'),
+          partner: path.resolve(__dirname, 'partner/index.html'),
           projects: path.resolve(__dirname, 'projects/index.html'),
           travel: path.resolve(__dirname, 'travel/index.html'),
           travelCostaRica: path.resolve(__dirname, 'travel/costa-rica/index.html'),

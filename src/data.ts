@@ -212,21 +212,6 @@ export const SERVICES: Service[] = [
     iconName: "Coins"
   },
   {
-    id: "travel",
-    title: "Travel Planning",
-    headline: "Trips that actually come together.",
-    body: "I've planned international trips for groups of 2 to 12 across Portugal, Spain, Costa Rica, Mexico, Canada, Hawaii, and dozens of US destinations — including a 10-day micro-wedding in a remote corner of Costa Rica. I research obsessively, build detailed itineraries, and establish the right contingencies so things go smoothly even when travel plans pivot. If you have an adventure on the horizon and you want someone to handle the heavy lifting so you can just show up and enjoy, let's talk.",
-    whatsIncluded: [
-      "Destination research & vetting",
-      "Detailed, custom-curated itineraries",
-      "Accommodation & lodge selection",
-      "Transportation & transfer logistics",
-      "Restaurant & local experience bookings",
-      "Comprehensive day-by-day contingency sheets"
-    ],
-    iconName: "Compass"
-  },
-  {
     id: "creative",
     title: "Creative & Special Projects",
     headline: "Visual polish and structured materials, made with care.",
@@ -240,5 +225,20 @@ export const SERVICES: Service[] = [
       "Promotional assets & graphic layouts"
     ],
     iconName: "Sparkles"
+  },
+  {
+    id: "travel",
+    title: "Travel Planning",
+    headline: "Trips that actually come together.",
+    body: "I've planned international trips for groups of 2 to 12 across Portugal, Spain, Costa Rica, Mexico, Canada, Hawaii, and dozens of US destinations — including a 10-day micro-wedding in a remote corner of Costa Rica. I research obsessively, build detailed itineraries, and establish the right contingencies so things go smoothly even when travel plans pivot. If you have an adventure on the horizon and you want someone to handle the heavy lifting so you can just show up and enjoy, let's talk.",
+    whatsIncluded: [
+      "Destination research & vetting",
+      "Detailed, custom-curated itineraries",
+      "Accommodation & lodge selection",
+      "Transportation & transfer logistics",
+      "Restaurant & local experience bookings",
+      "Comprehensive day-by-day contingency sheets"
+    ],
+    iconName: "Compass"
   }
 ];
