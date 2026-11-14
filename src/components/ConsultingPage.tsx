@@ -1,15 +1,16 @@
 import { useState } from "react";
-import { 
-  Compass, 
-  Coins, 
-  CheckSquare, 
-  Cpu, 
-  ArrowRight, 
-  Mail, 
-  Linkedin, 
-  MapPin, 
+import {
+  Compass,
+  Coins,
+  CheckSquare,
+  Cpu,
+  ArrowRight,
+  Mail,
+  Linkedin,
+  MapPin,
   CheckCircle2,
-  Sparkles
+  Sparkles,
+  Users
 } from "lucide-react";
 import { SERVICES } from "../data";
 import { submitToFormspree } from "../formspree";
@@ -152,7 +153,7 @@ export default function ConsultingPage() {
 
                     <div className="pt-4 border-t border-gray-100">
                       <h4 className="font-sans font-bold text-xs uppercase text-primary tracking-wider mb-3">
-                        What&apos;s Included:
+                        {service.id === "travel" ? "What's Included:" : "Examples:"}
                       </h4>
                       <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                         {service.whatsIncluded.map((item, idx) => (
@@ -224,6 +225,76 @@ export default function ConsultingPage() {
               </h3>
               <p className="font-sans text-text-secondary text-sm leading-relaxed">
                 I map out the plan, build the custom systems and solutions, and hand over a complete, highly organized package with zero downstream stress.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 3b. About Section (taken from the career page) */}
+      <section id="about" className="py-16 bg-white relative overflow-hidden snap-start scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-6 md:px-12">
+
+          <div className="text-center max-w-3xl mx-auto space-y-4 mb-10">
+            <h2 className="text-2xl md:text-4xl font-serif font-extrabold text-primary tracking-tight leading-tight">
+              Part strategist, part operator. <span className="text-accent-orange italic font-serif font-semibold">Always</span> in the room where it happens.
+            </h2>
+            <p className="font-sans text-text-secondary text-base md:text-lg leading-relaxed pt-2">
+              My career doesn&apos;t fit in one box — and that&apos;s intentional. I live at the intersections:
+              between data and storytelling, between product vision and execution, between the C-suite and the
+              30+ teams making it real. That&apos;s where high-leverage work happens, and where I thrive.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Card 1 */}
+            <div className="bg-neutral-light/60 p-6 rounded-organic-1 hover:rounded-organic-2 border border-gray-200/60 shadow-md hover:shadow-xl hover:shadow-accent-blue/[0.03] transition-all duration-500 hover:-translate-y-1">
+              <div className="flex items-center gap-3 mb-3">
+                <div className="w-10 h-10 rounded-organic-1 bg-accent-blue/10 flex items-center justify-center text-accent-blue shrink-0">
+                  <Compass className="w-5 h-5" />
+                </div>
+                <h3 className="text-xl font-bold font-serif text-primary">
+                  Systems Thinking
+                </h3>
+              </div>
+              <p className="font-sans text-text-secondary text-sm md:text-base leading-relaxed">
+                I see how pieces connect before others see the pieces. Whether it&apos;s a go-to-market motion, a
+                post-sale workflow, or a competitive landscape, I map the system first — then I find where
+                to pull the high-leverage lever.
+              </p>
+            </div>
+
+            {/* Card 2 */}
+            <div className="bg-neutral-light/60 p-6 rounded-organic-2 hover:rounded-organic-3 border border-gray-200/60 shadow-md hover:shadow-xl hover:shadow-accent-orange/[0.03] transition-all duration-500 hover:-translate-y-1">
+              <div className="flex items-center gap-3 mb-3">
+                <div className="w-10 h-10 rounded-organic-2 bg-accent-orange/10 flex items-center justify-center text-accent-orange shrink-0">
+                  <Users className="w-5 h-5" />
+                </div>
+                <h3 className="text-xl font-bold font-serif text-primary">
+                  Cross-Functional Execution
+                </h3>
+              </div>
+              <p className="font-sans text-text-secondary text-sm md:text-base leading-relaxed">
+                Aligning 30+ teams and 10+ departments is where most big initiatives die. I&apos;ve built the
+                frameworks, driven company-wide initiatives — across legal, engineering,
+                finance, sales, and product — to make complex plans happen.
+              </p>
+            </div>
+
+            {/* Card 3 */}
+            <div className="bg-neutral-light/60 p-6 rounded-organic-3 hover:rounded-organic-1 border border-gray-200/60 shadow-md hover:shadow-xl hover:shadow-accent-blue/[0.03] transition-all duration-500 hover:-translate-y-1">
+              <div className="flex items-center gap-3 mb-3">
+                <div className="w-10 h-10 rounded-organic-3 bg-primary/10 flex items-center justify-center text-primary shrink-0">
+                  <Coins className="w-5 h-5" />
+                </div>
+                <h3 className="text-xl font-bold font-serif text-primary">
+                  Data-Driven Strategy
+                </h3>
+              </div>
+              <p className="font-sans text-text-secondary text-sm md:text-base leading-relaxed">
+                I don&apos;t pitch fuzzy ideas — I build the case. Every strategy I deliver is grounded in
+                competitive analysis, customer feedback, and financial analysis, backed by a risk management
+                foundation that balances ambitious growth with precise execution.
               </p>
             </div>
           </div>

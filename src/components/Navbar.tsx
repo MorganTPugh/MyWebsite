@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Menu, X, Download, FileText, Briefcase, Sparkles } from "lucide-react";
+import { Menu, X, Download, FileText, Sparkles } from "lucide-react";
 import { isCorporateSite, isPartnerSite } from "../siteMode";
 
 interface NavbarProps {
@@ -121,41 +121,28 @@ export default function Navbar({ activePage, setActivePage, onScrollToSection }:
                 Experience
               </button>
             </>
-          ) : !isPartnerSite ? (
-            <button
+          ) : (
+            <a
               id="nav-portfolio-link"
-              onClick={() => handlePageSwitch("career")}
+              href="/"
               className={`font-sans text-sm font-medium transition-colors cursor-pointer flex items-center gap-1.5 ${
                 isHeaderDark ? "text-white/80 hover:text-accent-orange" : "text-primary/80 hover:text-accent-orange"
               }`}
             >
               <FileText className="w-4 h-4 text-accent-blue" />
-              Career Portfolio
-            </button>
-          ) : null}
+              Corporate Portfolio
+            </a>
+          )}
 
-          {/* Toggle Button for Consulting */}
-          {!isCorporateSite && !isPartnerSite && (
+          {/* Toggle Button for Consulting (career page only) */}
+          {!isCorporateSite && !isPartnerSite && activePage === "career" && (
             <button
               id="nav-consulting-toggle"
-              onClick={() => handlePageSwitch(activePage === "career" ? "consulting" : "career")}
-              className={`font-sans text-sm font-medium px-4 py-1.5 rounded-full border transition-all cursor-pointer flex items-center gap-2 ${
-                activePage === "consulting"
-                  ? "bg-accent-blue/15 text-accent-blue border-accent-blue/30 hover:bg-accent-blue/25"
-                  : "bg-transparent text-accent-orange border-accent-orange/30 hover:border-accent-orange hover:bg-accent-orange/5"
-              }`}
+              onClick={() => handlePageSwitch("consulting")}
+              className="font-sans text-sm font-medium px-4 py-1.5 rounded-full border transition-all cursor-pointer flex items-center gap-2 bg-transparent text-accent-orange border-accent-orange/30 hover:border-accent-orange hover:bg-accent-orange/5"
             >
-              {activePage === "career" ? (
-                <>
-                  <Sparkles className="w-3.5 h-3.5" />
-                  Consulting Services
-                </>
-              ) : (
-                <>
-                  <Briefcase className="w-3.5 h-3.5" />
-                  View Full Resume
-                </>
-              )}
+              <Sparkles className="w-3.5 h-3.5" />
+              Consulting Services
             </button>
           )}
 
@@ -176,29 +163,33 @@ export default function Navbar({ activePage, setActivePage, onScrollToSection }:
             Contact
           </button>
 
-          {/* Resume PDF Button */}
-          <a
-            id="nav-resume-btn"
-            href="/resume.pdf"
-            download="Morgan_Pugh_Resume.pdf"
-            className="flex items-center space-x-1.5 bg-accent-orange text-white px-4.5 py-2 rounded-lg text-sm font-semibold hover:bg-accent-orange/90 transition-all shadow-md hover:-translate-y-0.5 active:translate-y-0"
-          >
-            <Download className="w-4 h-4" />
-            <span>Resume</span>
-          </a>
+          {/* Resume PDF Button (career page only) */}
+          {activePage === "career" && (
+            <a
+              id="nav-resume-btn"
+              href="/resume.pdf"
+              download="Morgan_Pugh_Resume.pdf"
+              className="flex items-center space-x-1.5 bg-accent-orange text-white px-4.5 py-2 rounded-lg text-sm font-semibold hover:bg-accent-orange/90 transition-all shadow-md hover:-translate-y-0.5 active:translate-y-0"
+            >
+              <Download className="w-4 h-4" />
+              <span>Resume</span>
+            </a>
+          )}
         </nav>
 
         {/* Mobile menu trigger */}
         <div className="flex items-center space-x-3 md:hidden">
-          <a
-            id="nav-resume-mobile"
-            href="/resume.pdf"
-            download="Morgan_Pugh_Resume.pdf"
-            className="p-2 bg-accent-orange/15 text-accent-orange rounded-lg"
-            aria-label="Download Resume"
-          >
-            <Download className="w-4 h-4" />
-          </a>
+          {activePage === "career" && (
+            <a
+              id="nav-resume-mobile"
+              href="/resume.pdf"
+              download="Morgan_Pugh_Resume.pdf"
+              className="p-2 bg-accent-orange/15 text-accent-orange rounded-lg"
+              aria-label="Download Resume"
+            >
+              <Download className="w-4 h-4" />
+            </a>
+          )}
           <button
             id="nav-mobile-toggle"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -249,26 +240,26 @@ export default function Navbar({ activePage, setActivePage, onScrollToSection }:
                 Experience Timeline
               </button>
             </>
-          ) : !isPartnerSite ? (
-            <button
+          ) : (
+            <a
               id="mobile-nav-portfolio"
-              onClick={() => handlePageSwitch("career")}
+              href="/"
               className="text-left font-sans text-base font-semibold text-white/90 hover:text-accent-orange py-2 flex items-center gap-2"
             >
               <FileText className="w-5 h-5 text-accent-blue" />
-              Career Portfolio
-            </button>
-          ) : null}
+              Corporate Portfolio
+            </a>
+          )}
 
-          {/* Toggle between views in mobile */}
-          {!isCorporateSite && !isPartnerSite && (
+          {/* Toggle to consulting in mobile (career page only) */}
+          {!isCorporateSite && !isPartnerSite && activePage === "career" && (
             <button
               id="mobile-nav-toggle"
-              onClick={() => handlePageSwitch(activePage === "career" ? "consulting" : "career")}
+              onClick={() => handlePageSwitch("consulting")}
               className="text-left font-sans text-base font-semibold text-accent-orange py-2 flex items-center gap-2"
             >
               <Sparkles className="w-5 h-5" />
-              {activePage === "career" ? "Go to Consulting Services" : "Go to Career Portfolio"}
+              Go to Consulting Services
             </button>
           )}
 
@@ -288,15 +279,17 @@ export default function Navbar({ activePage, setActivePage, onScrollToSection }:
             Contact
           </button>
 
-          <a
-            id="mobile-nav-resume-download"
-            href="/resume.pdf"
-            download="Morgan_Pugh_Resume.pdf"
-            className="flex items-center justify-center space-x-2 bg-accent-orange text-white w-full py-3 rounded-lg text-sm font-bold shadow-md"
-          >
-            <Download className="w-4 h-4" />
-            <span>Download PDF Resume</span>
-          </a>
+          {activePage === "career" && (
+            <a
+              id="mobile-nav-resume-download"
+              href="/resume.pdf"
+              download="Morgan_Pugh_Resume.pdf"
+              className="flex items-center justify-center space-x-2 bg-accent-orange text-white w-full py-3 rounded-lg text-sm font-bold shadow-md"
+            >
+              <Download className="w-4 h-4" />
+              <span>Download PDF Resume</span>
+            </a>
+          )}
         </div>
       )}
     </header>
