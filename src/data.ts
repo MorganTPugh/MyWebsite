@@ -129,14 +129,15 @@ export const CAREER_TIMELINE: Experience[] = [
   },
   {
     company: "Elevance Health",
-    title: "Change Manager",
+    title: "Business Change Manager",
     dates: "September 2022 – November 2025",
     location: "Denver, CO (Remote)",
     bullets: [
       "Spearheaded post-sale process modernization initiative saving ~1 hour per sold case for 80+ employees across 28 markets by leading DocuSign automation and complete documentation redesign.",
       "Contributed to the go-to-market strategy for level-funded product across 14 markets, supporting pricing methodology redesign, sales training, competitive positioning, and customer experience improvements.",
       "Built and managed company-wide support infrastructure (mailbox + custom AI chatbot) enabling 400+ employees to conduct expert-level product conversations with external broker partners.",
-      "Ran an attrition analysis across 100 terminated accounts — cleaning and reclassifying the underlying data, then presenting findings to leadership, who built training and communication action plans from the recommendations."
+      "Ran an attrition analysis across 100 terminated accounts — cleaning and reclassifying the underlying data, then presenting findings to leadership, who built training and communication action plans from the recommendations.",
+      "Aligned 42 teams on a single enterprise discount program, consolidating 14 state versions and marketing flyers into one and ending an annual state-by-state update cycle."
     ]
   },
   {
@@ -147,7 +148,7 @@ export const CAREER_TIMELINE: Experience[] = [
     bullets: [
       "Managed a rapidly growing, $15M+ block of business in the Colorado market, which doubled in scale during tenure, while exceeding profitability targets through data-informed pricing and continuous competitive analysis.",
       "Caught a systemic pharmacy claims underpricing flaw in a third-party predictive risk model that no one else, internal or external, had caught first — independently investigated 20+ affected cases, quantified the financial exposure, and escalated a formal analysis directly to the vendor, who confirmed the issue and shipped a patch.",
-      "Built a broker tracking and evaluation framework that informed renewal strategies, negotiations, and partner relationship management, enhancing client retention and experience.",
+      "Built a broker tracking and evaluation framework connecting underwriting and sales that was adopted organically across the company and embedded in renewal workflows.",
       "Trained sales executives, support teams, and other underwriters in ABF-focused concepts — acting as a funding solutions expert and assisting with in-depth discussions with broker partners."
     ]
   },
