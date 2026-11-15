@@ -786,7 +786,7 @@ export default function CareerPage({
 
                     <p>
                       Financially, I&apos;m wired toward long-term thinking. I&apos;ve reached{" "}
-                      <strong className="text-primary font-bold">Coast FIRE</strong> by age 48, and I&apos;m working toward
+                      <strong className="text-primary font-bold">Coast FIRE</strong> to retire by age 45, and I&apos;m working toward
                       full financial independence, which means I think about money the way I think about business
                       strategy: compound what matters, cut the drag, stay patient.
                     </p>
@@ -799,7 +799,7 @@ export default function CareerPage({
                   THE GENERALIST ARCHETYPE: SYSTEMS THINKER
                 </span>
                 <p className="text-xs text-text-secondary leading-normal">
-                  In professional diagnostics, I score as a masterful **Systems Thinker** — a type of generalist 
+                  In professional diagnostics, I score as a masterful <strong className="font-bold text-primary">Systems Thinker</strong> — a type of generalist
                   who excels at seeing both the forest and the trees. I effortlessly navigate various domains to 
                   optimize workflows, unravel complex problems, and solve root causes rather than just symptoms.
                 </p>
