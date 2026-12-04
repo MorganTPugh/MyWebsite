@@ -63,24 +63,9 @@ export default function ConsultingPage() {
           </h1>
 
           <p className="font-sans text-text-secondary text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
-            I'm not just a consultant who hands you a plan and walks away. I'm a hands-on execution partner, bringing the
-            same structure, precision, and follow-through I built untangling high-stakes, complicated work, and rolling up
-            my sleeves to help get it done.
+            I'm a hands-on execution partner for projects that need more than advice — the kind where I bring real
+            structure and precision, then stay in it with you, rolling up my sleeves until it's actually done.
           </p>
-
-          <div className="flex justify-center pt-2">
-            <button
-              id="consulting-hero-cta"
-              onClick={() => {
-                const element = document.getElementById("consulting-services");
-                if (element) element.scrollIntoView({ behavior: "smooth" });
-              }}
-              className="bg-accent-orange text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:bg-accent-orange/90 transition-all hover:-translate-y-0.5 cursor-pointer flex items-center gap-2 group"
-            >
-              <span>See What I Offer</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-            </button>
-          </div>
         </div>
       </section>
 
@@ -103,10 +88,10 @@ export default function ConsultingPage() {
                 I&apos;ve spent years bringing order to complexity in the enterprise world — mapping messy systems, aligning teams, turning chaotic timelines into plans people can actually execute. Somewhere along the way I realized the same skills work just as well outside the office.
               </p>
               <p>
-                Most people don&apos;t need less on their plate — they need a system for handling what&apos;s already there. That&apos;s what I&apos;m passionate about: taking something that feels overwhelming — a stalled project, a confusing budget, a 12-person trip, a fundraising deck due Friday — and turning it into a clear, doable plan. Less stress. More time back. Actual progress instead of spinning your wheels.
+                Many people need less on their plate, or they need a system for handling what&apos;s already there. That&apos;s what I&apos;m passionate about: taking something that feels overwhelming — a stalled project, a confusing budget, a 12-person trip, a fundraising deck — and turning it into a clear, doable plan. Less stress. More time back. Actual progress instead of spinning your wheels.
               </p>
               <p>
-                Whether it&apos;s logistics, finances, travel, or a piece of creative work that needs to look as good as the thinking behind it, I bring the same thing to all of it: structure, follow-through, and an obsessive attention to the details that make things actually work.
+                Whether it&apos;s logistics, finances, personal projects, or a piece of creative work that needs to look as good as the thinking behind it, I bring the same thing to all of it: structure, hands-on execution, and an obsessive attention to the details that make things actually work.
               </p>
               <p className="font-semibold text-primary">
                 If it feels like too many moving parts, that&apos;s usually where I do my best work. Let&apos;s talk about what&apos;s on your plate.
@@ -115,11 +100,8 @@ export default function ConsultingPage() {
           </div>
 
           <div className="max-w-3xl mx-auto mb-10 text-center space-y-2">
-            <span className="font-mono text-[11px] font-bold text-accent-blue tracking-widest uppercase">
-              A Few Examples — Not The Full List
-            </span>
-            <p className="font-sans text-text-secondary text-sm md:text-base leading-relaxed">
-              These are the projects I get asked about most, but they&apos;re a sample, not a menu. If what you need doesn&apos;t fit neatly into one of these, reach out anyway — I&apos;m open to almost anything.
+            <p className="font-sans text-primary/80 text-sm md:text-base leading-relaxed">
+              These are the projects I get asked about most, but they&apos;re a sample, not a menu. If what you need doesn&apos;t fit neatly into one of these, reach out anyway.
             </p>
           </div>
 
@@ -149,7 +131,7 @@ export default function ConsultingPage() {
                       </p>
                     </div>
 
-                    <p className="font-sans text-text-secondary text-sm md:text-base leading-relaxed">
+                    <p className="font-sans text-text-secondary text-sm md:text-base leading-relaxed whitespace-pre-line">
                       {service.body}
                     </p>
 

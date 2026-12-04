@@ -122,9 +122,9 @@ export const CAREER_TIMELINE: Experience[] = [
     location: "Denver, CO (Remote)",
     bullets: [
       "As a 4-person team, achieved 73% YoY product membership growth by rebuilding the go-to-market strategy, transforming pricing methodologies, building tools across departments, process improvements, and sales enablement across 14+ markets.",
-      "Built the organization's competitive intelligence model, benchmarking pricing, offerings, and GTM against national competitors, and presented it to leadership. This became the strategy document that drove changes across all departments.",
-      "Blocked a proposed expansion into a new state market by presenting a data-backed analysis including provider-cost structures, chronic-illness prevalence, claims volatility data and physician density - preventing a margin loss leadership had not priced in.",
-      "Automated the data gathering and file preparation behind account renewals with a ChatGPT and Power Automate workflow, adopted company-wide and saving analysts hundreds of hours annually."
+      "Built the organization's competitive intelligence model, benchmarking pricing, offerings, and GTM against national competitors, and presented it to VPs and state leadership. This became the team's strategy reference, driving changes to billing terms, pricing guidance, sales training, and client-experience processes.",
+      "Coordinate execution across 30+ teams and 10+ departments — Legal, Compliance, Finance, Sales, Engineering, Actuarial, and Underwriting — reporting progress, risks, and KPI outcomes directly to the Senior Leadership Team.",
+      "Automated the data gathering and file preparation behind account renewals with an AI and Power Automate workflow, now adopted by risk analyst teams across the nation."
     ]
   },
   {
@@ -133,11 +133,11 @@ export const CAREER_TIMELINE: Experience[] = [
     dates: "September 2022 – November 2025",
     location: "Denver, CO (Remote)",
     bullets: [
-      "Spearheaded post-sale process modernization initiative saving ~1 hour per sold case for 80+ employees across 28 markets by leading DocuSign automation and complete documentation redesign.",
-      "Contributed to the go-to-market strategy for level-funded product across 14 markets, supporting pricing methodology redesign, sales training, competitive positioning, and customer experience improvements.",
-      "Built and managed company-wide support infrastructure (mailbox + custom AI chatbot) enabling 400+ employees to conduct expert-level product conversations with external broker partners.",
+      "Led a post-sale process redesign across 14 markets and 28 sales support teams — cutting paperwork from 22 pages to 14, implementing DocuSign with Salesforce, and saving roughly 1 hour per new client for 80+ internal employees.",
+      "Redirected two proposed growth strategies, including a new-state expansion, with data-backed analysis of provider costs, chronic illness prevalence, claims volatility, and physician density — avoiding large-scale profit losses.",
+      "Aligned 42 teams on a single enterprise discount program, consolidating 14 state versions and marketing flyers into one and ending an annual state-by-state update cycle.",
       "Ran an attrition analysis across 100 terminated accounts — cleaning and reclassifying the underlying data, then presenting findings to leadership, who built training and communication action plans from the recommendations.",
-      "Aligned 42 teams on a single enterprise discount program, consolidating 14 state versions and marketing flyers into one and ending an annual state-by-state update cycle."
+      "Guided engineers as one of two primary end users of a new enterprise rating platform, translating pricing logic into technical requirements — now used daily by about 100 analysts."
     ]
   },
   {
@@ -149,7 +149,7 @@ export const CAREER_TIMELINE: Experience[] = [
       "Managed a rapidly growing, $15M+ block of business in the Colorado market, which doubled in scale during tenure, while exceeding profitability targets through data-informed pricing and continuous competitive analysis.",
       "Caught a systemic pharmacy claims underpricing flaw in a third-party predictive risk model that no one else, internal or external, had caught first — independently investigated 20+ affected cases, quantified the financial exposure, and escalated a formal analysis directly to the vendor, who confirmed the issue and shipped a patch.",
       "Built a broker tracking and evaluation framework connecting underwriting and sales that was adopted organically across the company and embedded in renewal workflows.",
-      "Trained sales executives, support teams, and other underwriters in ABF-focused concepts — acting as a funding solutions expert and assisting with in-depth discussions with broker partners."
+      "Launched two new product offerings based on original market analysis, serving as the market's go-to product expert."
     ]
   },
   {
@@ -183,16 +183,18 @@ export const PERSONAL_FACTS: PersonalFact[] = [
 export const SERVICES: Service[] = [
   {
     id: "project",
-    title: "Managing Professional or Personal Projects",
-    headline: "High-stakes operational execution brought to your biggest goals.",
-    body: "My day job is coordinating cross-functional teams through high-stakes enterprise initiatives. I bring that exact operational rigor, timeline planning, and execution speed to your personal and small-business projects. Whether you have an initiative that feels overwhelming, has too many moving parts, or keeps stalling out — I can step in, map the system, establish milestones, set up smart tools or automated workflows, and get you across the finish line.",
+    title: "Project Execution & Operational Management",
+    headline: "Enterprise-level rigor for your most important business and personal initiatives.",
+    body: "Big ideas rarely fail from a lack of vision—they stall out under too many moving parts. My day job is leading cross-functional teams through complex, high-stakes enterprise initiatives. I bring that exact operational discipline, timeline clarity, and execution speed to your small business or personal life. Whether you're launching something new, overhauling a messy workflow, or staring down a massive life transition, I step in to map the plan, set up the right tools and automations, manage the milestones, and carry the project across the finish line.",
     whatsIncluded: [
-      "Project scoping & requirement definition",
-      "Actionable timeline & dependency roadmaps",
-      "Process mapping & standard operating procedures",
-      "Workflow efficiency & smart tool setup",
-      "Stakeholder, vendor & partner alignment",
-      "Pragmatic risk management & workaround planning"
+      "Launching a new product, course, or service",
+      "Untangling messy workflows into repeatable team SOPs",
+      "Setting up clean Notion, Asana, or ClickUp boards",
+      "Managing website redesigns from kickoff to launch",
+      "Quarterbacking a complex move or home renovation",
+      "Automating repetitive admin tasks across your tools",
+      "Turning a stalled side hustle into reality",
+      "Organizing scattered family records and digital files"
     ],
     iconName: "CheckSquare"
   },
@@ -200,14 +202,16 @@ export const SERVICES: Service[] = [
     id: "finance",
     title: "Personal Finance Coaching",
     headline: "Clarity on your money — without the jargon.",
-    body: "With a Finance degree, a passion for personal finance, and years of corporate underwriting experience, I love helping people understand their numbers. Having reached Coast FIRE (Financial Independence, Retire Early) myself, I am passionate about helping others build strategies that serve their lives. Whether you want to build a budget that makes sense, understand your investment landscape, map out a major financial decision, or just get organized, I provide clean, objective, non-jargon spreadsheets and plans. *Note: I am not a licensed financial advisor; I provide educational support and strategic organization.*",
+    body: "With a Finance degree, years of corporate underwriting experience, and a personal milestone of reaching Coast FIRE (Financial Independence, Retire Early), I'm passionate about helping people build financial strategies that actually serve their lives. Whether you want to build a budget that makes sense, demystify your investment landscape, stress-test a major financial decision, or just get organized, I provide clean, objective spreadsheets and clear plans to help you move forward with confidence.\n\nNote: I am not a licensed financial advisor; I offer educational support, financial literacy, and strategic organization.",
     whatsIncluded: [
-      "Custom budget & cashflow creation",
-      "Monthly spending & savings analysis",
-      "Investment basics & allocation education",
-      "Coast FIRE & full FIRE goal-setting",
-      "Personal financial organization systems",
-      "Strategic decision-support spreadsheets"
+      "Building a realistic, jargon-free household budget",
+      "Modeling the math behind a career pivot",
+      "Mapping out a custom Coast FIRE roadmap",
+      "Creating clean cash-flow trackers in Google Sheets",
+      "Organizing scattered retirement and investment accounts",
+      "Building a stress-free debt payoff timeline",
+      "Merging finances cleanly before marriage or cohabitation",
+      "Separating business and personal cash flow cleanly"
     ],
     iconName: "Coins"
   },
@@ -215,14 +219,16 @@ export const SERVICES: Service[] = [
     id: "creative",
     title: "Creative & Special Projects",
     headline: "Visual polish and structured materials, made with care.",
-    body: "From designing high-impact digital collateral to organizing custom events, I love bringing ideas to life visually and operationally. Whether you need fundraising flyers, informational packets, custom graphics, or a beautifully formatted handbook, I combine structural clarity with clean, modern design. I specialize in helping non-profits, local initiatives, and creative individuals present their best work to the world.",
+    body: "Great ideas deserve presentation that matches their impact. Whether you need donor-ready fundraising packets, eye-catching event flyers, custom digital graphics, or a beautifully formatted handbook, I pair structural clarity with clean, modern design. I love helping non-profits, local initiatives, and creative individuals translate messy drafts and raw ideas into cohesive, polished materials you're proud to share.",
     whatsIncluded: [
-      "Custom flyer & poster design",
-      "Event collateral & presentation slides",
-      "Digital brochure & workbook formatting",
-      "Non-profit outreach & fundraising materials",
-      "Content layout & document design",
-      "Promotional assets & graphic layouts"
+      "Designing donor-ready fundraising packets and one-pagers",
+      "Turning rough notes into polished digital handbooks",
+      "Creating eye-catching flyers for local community events",
+      "Building clean, modern pitch decks for founders",
+      "Designing cohesive social media and event graphics",
+      "Formatting training manuals and client welcome guides",
+      "Refreshing outdated brochures, menus, or program booklets",
+      "Polishing presentations so your message lands clearly"
     ],
     iconName: "Sparkles"
   },
@@ -232,12 +238,14 @@ export const SERVICES: Service[] = [
     headline: "Trips that actually come together.",
     body: "I've planned international trips for groups of 2 to 12 across Portugal, Spain, Costa Rica, Mexico, Canada, Hawaii, and dozens of US destinations — including a 10-day micro-wedding in a remote corner of Costa Rica. I research obsessively, build detailed itineraries, and establish the right contingencies so things go smoothly even when travel plans pivot. If you have an adventure on the horizon and you want someone to handle the heavy lifting so you can just show up and enjoy, let's talk.",
     whatsIncluded: [
-      "Destination research & vetting",
-      "Detailed, custom-curated itineraries",
-      "Accommodation & lodge selection",
-      "Transportation & transfer logistics",
-      "Restaurant & local experience bookings",
-      "Comprehensive day-by-day contingency sheets"
+      "Building day-by-day itineraries for international group trips",
+      "Planning logistics for destination weddings and milestones",
+      "Coordinating multi-generational family vacations without the stress",
+      "Mapping out scenic, multi-stop road trip routes",
+      "Researching accommodations, transfers, and local hidden gems",
+      "Organizing small company retreats or team offsites",
+      "Creating backup plans so travel pivots smoothly",
+      "Designing custom solo adventures or sabbatical trips"
     ],
     iconName: "Compass"
   }
