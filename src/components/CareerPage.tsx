@@ -60,7 +60,6 @@ function MetricCounter({ value, label }: { value: string; label?: string }) {
     }
 
     const targetNum = parseInt(match[1], 10);
-    const suffix = value.replace(match[1], "");
     let start = 0;
     const duration = 1500; // 1.5s
     const startTime = performance.now();
@@ -73,7 +72,7 @@ function MetricCounter({ value, label }: { value: string; label?: string }) {
       const easeProgress = progress * (2 - progress);
       const current = Math.floor(start + easeProgress * (targetNum - start));
       
-      setCount(`${current}${suffix}`);
+      setCount(value.replace(match[1], String(current)));
 
       if (progress < 1) {
         requestAnimationFrame(updateCount);
@@ -220,7 +219,7 @@ export default function CareerPage({
   }, []);
 
   const subtitles = [
-    "73% YoY product growth across 14+ markets.",
+    "Membership nearly quadrupled over 4 years.",
     "1,000+ hours saved through process modernization.",
     "Cross-functional leader across 30+ teams."
   ];
@@ -856,9 +855,6 @@ export default function CareerPage({
                     <span className="block font-mono text-[10px] uppercase font-bold text-white/50">Based In</span>
                     <span className="block font-sans text-sm font-semibold text-white">
                       Denver, Colorado
-                    </span>
-                    <span className="block font-sans text-xs font-semibold text-accent-orange">
-                      Open to opportunities worldwide
                     </span>
                   </div>
                 </div>

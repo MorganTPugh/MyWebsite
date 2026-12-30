@@ -2,10 +2,10 @@ import { Skill, Experience, ImpactHighlight, Service, PersonalFact } from "./typ
 
 export const IMPACT_HIGHLIGHTS: ImpactHighlight[] = [
   {
-    metric: "73%",
-    metricLabel: "YoY Growth",
+    metric: "Nearly 4×",
+    metricLabel: "Membership Growth",
     headline: "Creating an enterprise growth engine.",
-    story: "Inherited a product that had been deprioritized for years. As a 4 person team, we rebuilt the go-to-market motion - redesigning and training on pricing methodologies, training 30+ sales teams on consultative strategies, and leading cross-functional coordination across dozens of teams. This has resulted in substantial growth rates for 4 years in a row, alongside brag-worthy profitability figures.",
+    story: "Inherited a product that had been deprioritized for years. As a 4 person team, we rebuilt the go-to-market motion - redesigning and training on pricing methodologies, training 30+ sales teams on consultative strategies, and leading cross-functional coordination across dozens of teams. Membership has nearly quadrupled over 4 years, alongside brag-worthy profitability figures.",
     category: "GTM & Growth"
   },
   {
@@ -16,11 +16,11 @@ export const IMPACT_HIGHLIGHTS: ImpactHighlight[] = [
     category: "Process & Change Management"
   },
   {
-    metric: "400+",
+    metric: "500+",
     metricLabel: "Enabled Peers",
     headline: "Turned product knowledge into a company-wide capability.",
-    story: "Solo-built and deployed a Custom GPT chatbot grounded in internal product documentation, rate tables, and process guides — writing the reference material myself and engineering prompt routing to surface accurate, department-specific answers instead of generic ones. Combined with the management of a centralized mailbox, 400+ employees have been empowered to clearly explain our value proposition and simplify complex conversations with external partners.",
-    category: "AI & Enablement"
+    story: "Served as a product expert for 500+ employees through a central support inbox, turning recurring questions into training and product fixes. The result: teams that can clearly explain our value proposition and simplify complex conversations with external partners.",
+    category: "Product Enablement"
   },
   {
     metric: "2×",
@@ -105,9 +105,7 @@ export const SKILL_CATEGORIES = [
       "ChatGPT",
       "NotebookLM",
       "Gemini",
-      "Prompt Engineering",
-      "AI Context Engineering",
-      "Custom Chatbot Development",
+      "AI Context and Prompt Engineering",
       "AI Prototyping & Development",
       "AI Workflow Automation"
     ]
@@ -121,8 +119,9 @@ export const CAREER_TIMELINE: Experience[] = [
     dates: "November 2025 – Present",
     location: "Denver, CO (Remote)",
     bullets: [
-      "As a 4-person team, achieved 73% YoY product membership growth by rebuilding the go-to-market strategy, transforming pricing methodologies, building tools across departments, process improvements, and sales enablement across 14+ markets.",
-      "Built the organization's competitive intelligence model, benchmarking pricing, offerings, and GTM against national competitors, and presented it to VPs and state leadership. This became the team's strategy reference, driving changes to billing terms, pricing guidance, sales training, and client-experience processes.",
+      "As a 4-person team, nearly quadrupled product membership over 4 years by rebuilding the go-to-market strategy, transforming pricing methodologies, building tools across departments, process improvements, and sales enablement across 14+ markets.",
+      "Refreshed and significantly expanded the team's competitive analysis in 2026, drawing on six focus markets and 60+ Sales and Underwriting partners — the leadership presentation helped elevate billing and plan flexibility as strategic priorities.",
+      "Ran an attrition analysis across 98 terminated accounts — cleaning and reclassifying the underlying data, then presenting findings to leadership, who built training and communication action plans from the recommendations.",
       "Coordinate execution across 30+ teams and 10+ departments — Legal, Compliance, Finance, Sales, Engineering, Actuarial, and Underwriting — reporting progress, risks, and KPI outcomes directly to the Senior Leadership Team.",
       "Automated the data gathering and file preparation behind account renewals with an AI and Power Automate workflow, now adopted by risk analyst teams across the nation."
     ]
@@ -134,9 +133,9 @@ export const CAREER_TIMELINE: Experience[] = [
     location: "Denver, CO (Remote)",
     bullets: [
       "Led a post-sale process redesign across 14 markets and 28 sales support teams — cutting paperwork from 22 pages to 14, implementing DocuSign with Salesforce, and saving roughly 1 hour per new client for 80+ internal employees.",
+      "Built the organization's first competitive intelligence model, benchmarking pricing, offerings, and GTM against national competitors, and presented it to VPs and state leadership. This became the team's strategy reference, driving changes to billing terms, pricing guidance, sales training, and client-experience processes.",
       "Redirected two proposed growth strategies, including a new-state expansion, with data-backed analysis of provider costs, chronic illness prevalence, claims volatility, and physician density — avoiding large-scale profit losses.",
       "Aligned 42 teams on a single enterprise discount program, consolidating 14 state versions and marketing flyers into one and ending an annual state-by-state update cycle.",
-      "Ran an attrition analysis across 100 terminated accounts — cleaning and reclassifying the underlying data, then presenting findings to leadership, who built training and communication action plans from the recommendations.",
       "Guided engineers as one of two primary end users of a new enterprise rating platform, translating pricing logic into technical requirements — now used daily by about 100 analysts."
     ]
   },
